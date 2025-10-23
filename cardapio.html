@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Breno Food - Cardápio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+
+<body>
+    <header>
+        <div class="container">
+            <nav>
+                <h1 class="logo">Breno Food</h1>
+                <ul>
+                    <li><a href="index.html">Início</a></li>
+                    <li><a href="cardapio.html">Cardápio</a></li>
+                    <li><a href="contato.html">Contato</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="cardapio">
+            <div class="container">
+                <h2 class="titulo-secao">Escolha o seu preferido!</h2>
+
+                <section class="categoria-pratos">
+                    <h3>Combos Especiais</h3>
+                    <ul class="lista-itens">
+                        <li data-nome="Combo Família" data-preco="99.90">
+                            <img src="https://i.pinimg.com/736x/86/81/a5/8681a54e7d70a9ed1a9a79ee98f61c7c.jpg" width="600" alt="4 hamburguers e porção de cheedar">
+                            <h4>Combo Família</h4>
+                            <p>Combo perfeito, 4 hamburguers com cheedar e porção de batata</p>
+                            <span class="preco">R$ 99,90</span>
+                            <div class="quantidade-selector">
+                                <button class="btn-subtrair">-</button>
+                                <input type="number" class="quantidade" value="0" min="0" readonly>
+                                <button class="btn-somar">+</button>
+                            </div>
+                        </li>
+                        <li data-nome="Combo Casal" data-preco="75.50">
+                            <img src="https://i.pinimg.com/736x/6d/51/6c/6d516c72290b638eca8e509f6551b58e.jpg" width="600" alt="2 cocas latas e 4 hamburguers duplos com cheedar">
+                            <h4>Combo Casal</h4>
+                            <p>Quatro Hamburguers duplos com cheedar + duas cocas latas. Perfeito para um jantar a dois.</p>
+                            <span class="preco">R$ 75,50</span>
+                            <div class="quantidade-selector">
+                                <button class="btn-subtrair">-</button>
+                                <input type="number" class="quantidade" value="0" min="0" readonly>
+                                <button class="btn-somar">+</button>
+                            </div>
+                        </li>
+                    </ul>
+                </section>
+
+                <section class="categoria-pratos">
+                    <h3>Individuais</h3>
+                    <ul class="lista-itens">
+                        <li data-nome="Individual para matar a fome" data-preco="30.00">
+                            <img src="https://i.pinimg.com/736x/22/f1/b8/22f1b876ce50c85325cae1271f7d6428.jpg" width="600" alt="porçao de batata, um hamburguer simples, uma coca zero lata">
+                            <h4>Individual para matar a fome</h4>
+                            <p>Um Hamburguer simples, porção de batata e uma coca zero</p>
+                            <span class="preco">R$ 30,00</span>
+                            <div class="quantidade-selector">
+                                <button class="btn-subtrair">-</button>
+                                <input type="number" class="quantidade" value="0" min="0" readonly>
+                                <button class="btn-somar">+</button>
+                            </div>
+                        </li>
+                        <li data-nome="Porção Batata Frita" data-preco="38.90">
+                            <img src="https://i.pinimg.com/736x/66/99/c5/6699c59deb6ef08ef0ddbd28dd60a98f.jpg" width="600" alt="Porçao batata frita">
+                            <h4>Porção Batata Frita</h4>
+                            <p>Porção de batata frita média.</p>
+                            <span class="preco">R$ 38,90</span>
+                            <div class="quantidade-selector">
+                                <button class="btn-subtrair">-</button>
+                                <input type="number" class="quantidade" value="0" min="0" readonly>
+                                <button class="btn-somar">+</button>
+                            </div>
+                        </li>
+                    </ul>
+                </section>
+
+                <section class="categoria-pratos">
+                    <h3>Pizzas</h3>
+                    <ul class="lista-itens">
+                        <li data-nome="Pizzas" data-preco="45.00">
+                            <img src="https://i.pinimg.com/1200x/6a/88/32/6a8832d29a911b320f9c68af86f8e134.jpg" width="600" alt="pizza calabresa">
+                            <h4>Pizza</h4>
+                            <p>Pizza Calabresa Media - 6 pedaços</p>
+                            <span class="preco">R$ 45,00</span>
+                            <div class="quantidade-selector">
+                                <button class="btn-subtrair">-</button>
+                                <input type="number" class="quantidade" value="0" min="0" readonly>
+                                <button class="btn-somar">+</button>
+
+                                <li data-nome="Pizzas" data-preco="50.00">
+                                    <img src="https://i.pinimg.com/1200x/c2/d7/96/c2d796fa468a0c477491f08f030c764f.jpg" width="600" alt="pizza sensação">
+                                    <h4>Pizza doce</h4>
+                                    <p>Pizza Doce Sensação</p>
+                                    <span class="preco">R$ 50,00</span>
+                                    <div class="quantidade-selector">
+                                        <button class="btn-subtrair">-</button>
+                                        <input type="number" class="quantidade" value="0" min="0" readonly>
+                                        <button class="btn-somar">+</button>
+                                    </div>
+                                </li>
+                            </div>
+                        </li>
+                    </ul>
+                </section>
+
+                <section class="categoria-pratos">
+                    <h3>Bebidas</h3>
+                    <ul class="lista-itens">
+                        <li data-nome="Refrigerante (Coca Lata)" data-preco="8.00">
+                            <img src="https://i.pinimg.com/1200x/ae/2d/65/ae2d65d73a98f127fdc0b320b2482c8b.jpg" width="600" alt="coca lata">
+                            <h4>Refrigerante</h4>
+                            <p>Coca Lata 350ML</p>
+                            <span class="preco">R$ 8,00</span>
+                            <div class="quantidade-selector">
+                                <button class="btn-subtrair">-</button>
+                                <input type="number" class="quantidade" value="0" min="0" readonly>
+                                <button class="btn-somar">+</button>
+                            </div>
+                        </li>
+                        <li data-nome="Refrigerante (Pepsi Lata)" data-preco="7.50">
+                            <img src="https://i.pinimg.com/736x/ab/75/41/ab75419e25d13f4976792c6039232e9b.jpg" width="600" alt="refrigerante Pepsi">
+                            <h4>Refrigerante</h4>
+                            <p>Pepsi Lata</p>
+                            <span class="preco">R$ 7,50</span>
+                            <div class="quantidade-selector">
+                                <button class="btn-subtrair">-</button>
+                                <input type="number" class="quantidade" value="0" min="0" readonly>
+                                <button class="btn-somar">+</button>
+                            </div>
+                        </li>
+                    </ul>
+                </section>
+
+                ...
+                <div class="finalizar-pedido">
+                    <div class="informacoes-cliente">
+                        <label for="nome-cliente">Faça seu pedido aqui!!</label>
+                        <label for="nome-cliente">Seu nome:</label>
+                        <input type="text" id="nome-cliente" placeholder="Digite seu nome completo">
+
+                        <label for="endereco-cliente">Endereço de entrega:</label>
+                        <input type="text" id="endereco-cliente" placeholder="Rua, número, bairro, complemento">
+                    </div>
+
+                    <button id="btn-finalizar-pedido" class="btn-cardapio">Finalizar Pedido</button>
+                    <p id="total-pedido">Total: R$ 0,00</p>
+                </div>
+                ...
+
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 SistemasBPC. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+
+
+</body>
+
+</html>
